@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: legendary-hertz-1f985449e6-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: legendary-hertz-1f985449e6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
